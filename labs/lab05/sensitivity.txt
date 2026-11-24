@@ -1,0 +1,4 @@
+period 40 ns, corner tt: worst slack max 30.84 worst slack min 0.63 
+period 40 ns, corner ss: worst slack max 22.25 worst slack min 1.81 
+period 20 ns, corner tt: worst slack max 10.84 worst slack min 0.63 
+period 20 ns, corner ss: worst slack max 2.25 worst slack min 1.81 

@@ -1,0 +1,37 @@
+==== check_setup (unconstrained endpoints, unclocked regs, missing delays)
+==== worst slack
+worst slack max 22.25
+worst slack min 1.81
+tns max 0.00
+==== worst path per group (setup)
+max_delay/setup group in2reg
+                                     Required  Actual
+Endpoint                               Delay   Delay   Slack
+------------------------------------------------------------
+_637_/D (gf180mcu_fd_sc_mcu7t5v0__dffrnq_1)   38.36   14.29   24.08 (MET)
+max_delay/setup group reg2out
+                                     Required  Actual
+Endpoint                               Delay   Delay   Slack
+------------------------------------------------------------
+y[0] (output)                          37.50    2.55   34.95 (MET)
+max_delay/setup group reg2reg
+                                     Required  Actual
+Endpoint                               Delay   Delay   Slack
+------------------------------------------------------------
+_633_/D (gf180mcu_fd_sc_mcu7t5v0__dffrnq_1)   38.23   15.98   22.25 (MET)
+==== worst path per group (hold)
+min_delay/hold group in2reg
+                                     Required  Actual
+Endpoint                               Delay   Delay   Slack
+------------------------------------------------------------
+_653_/D (gf180mcu_fd_sc_mcu7t5v0__dffrnq_1)    0.67    2.61    1.95 (MET)
+min_delay/hold group reg2out
+                                     Required  Actual
+Endpoint                               Delay   Delay   Slack
+------------------------------------------------------------
+out_valid (output)                     -1.50    1.82    3.32 (MET)
+min_delay/hold group reg2reg
+                                     Required  Actual
+Endpoint                               Delay   Delay   Slack
+------------------------------------------------------------
+_635_/D (gf180mcu_fd_sc_mcu7t5v0__dffrnq_1)    0.67    2.47    1.81 (MET)
