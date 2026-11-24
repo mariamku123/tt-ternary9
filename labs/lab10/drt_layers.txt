@@ -1,0 +1,20 @@
+ Metal2    1302
+ Metal3      46
+ Metal4       0
+Total wire length on LAYER Metal1 = 0 um.
+Total wire length on LAYER Metal2 = 9132 um.
+Total wire length on LAYER Metal3 = 8314 um.
+Total wire length on LAYER Metal4 = 370 um.
+Total wire length on LAYER Metal5 = 0 um.
+ Metal1    1672
+ Metal2    1302
+ Metal3      46
+ Metal4       0
+Up-via summary (total 3020):
+
+---------------
+  Poly2       0
+ Metal1    1672
+ Metal2    1302
+ Metal3      46
+ Metal4       0
