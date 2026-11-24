@@ -1,0 +1,53 @@
+    elapsed time = 00:00:01, memory = 184.89 (MB).
+[INFO DRT-0199]   Number of violations = 86.
+Viol/Layer      Metal1 Metal2 Metal3 Metal4
+Metal Spacing        0     18      0      3
+Recheck              4     15      3      0
+Short                0     41      2      0
+[INFO DRT-0267] cpu time = 00:00:30, elapsed time = 00:00:02, memory = 452.18 (MB), peak = 494.10 (MB)
+Total wire length = 17972 um.
+Total wire length on LAYER Metal1 = 0 um.
+Total wire length on LAYER Metal2 = 9288 um.
+Total wire length on LAYER Metal3 = 8374 um.
+Total wire length on LAYER Metal4 = 309 um.
+Total wire length on LAYER Metal5 = 0 um.
+Total number of vias = 3009.
+Up-via summary (total 3009):
+
+---------------
+--
+    elapsed time = 00:00:02, memory = 496.18 (MB).
+[INFO DRT-0199]   Number of violations = 9.
+Viol/Layer      Metal2
+Short                9
+[INFO DRT-0267] cpu time = 00:00:30, elapsed time = 00:00:02, memory = 538.12 (MB), peak = 538.12 (MB)
+Total wire length = 17812 um.
+Total wire length on LAYER Metal1 = 0 um.
+Total wire length on LAYER Metal2 = 9194 um.
+Total wire length on LAYER Metal3 = 8310 um.
+Total wire length on LAYER Metal4 = 307 um.
+Total wire length on LAYER Metal5 = 0 um.
+Total number of vias = 3020.
+Up-via summary (total 3020):
+
+---------------
+  Poly2       0
+ Metal1    1671
+--
+    elapsed time = 00:00:01, memory = 464.93 (MB).
+[INFO DRT-0199]   Number of violations = 4.
+Viol/Layer      Metal2
+Short                4
+[INFO DRT-0267] cpu time = 00:00:24, elapsed time = 00:00:01, memory = 540.90 (MB), peak = 540.90 (MB)
+Total wire length = 17817 um.
+Total wire length on LAYER Metal1 = 0 um.
+Total wire length on LAYER Metal2 = 9203 um.
+Total wire length on LAYER Metal3 = 8305 um.
+Total wire length on LAYER Metal4 = 308 um.
+Total wire length on LAYER Metal5 = 0 um.
+Total number of vias = 3004.
+Up-via summary (total 3004):
+
+---------------
+  Poly2       0
+ Metal1    1671

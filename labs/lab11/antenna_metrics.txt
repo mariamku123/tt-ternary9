@@ -1,0 +1,9 @@
+antenna__violating__nets 0
+antenna__violating__pins 0
+route__antenna_violation__count 0
+antenna_diodes_count 0
+route__drc_errors__iter:0 86
+route__drc_errors__iter:1 9
+route__drc_errors__iter:2 4
+route__drc_errors__iter:3 0
+route__drc_errors 0
