@@ -1,0 +1,9 @@
+TAPS=3 ACC_W=12: clean
+TAPS=3 ACC_W=16: clean
+TAPS=3 ACC_W=20: clean
+TAPS=5 ACC_W=12: clean
+TAPS=5 ACC_W=16: clean
+TAPS=5 ACC_W=20: clean
+TAPS=7 ACC_W=12: clean
+TAPS=7 ACC_W=16: clean
+TAPS=7 ACC_W=20: clean

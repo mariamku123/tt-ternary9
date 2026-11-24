@@ -1,0 +1,7 @@
+                    klayout__drc_error__count not reported.                     
+                    KLayout.DRC may have been skipped.                          
+design__instance__count 1998
+timing__setup__ws -1.3870291974230835
+timing__hold__ws 0.42528465286489175
+magic__drc_error__count 0
+design__lvs_error__count 0

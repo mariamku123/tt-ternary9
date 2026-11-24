@@ -44,6 +44,9 @@ async def load(dut, m, codes):
 
 async def send(dut, m, x):
     await cyc(dut, x, STB)
+    for _ in range(4):                                  # wait for the result (pipeline latency)
+        if bit(dut.uio_out.value, VALID): break
+        await RisingEdge(dut.clk); await FallingEdge(dut.clk)
     y = m.push(x)
     out = dut.uio_out.value
     exp8 = max(-128, min(127, y))
