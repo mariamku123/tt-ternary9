@@ -1,0 +1,46 @@
+design__die__bbox                          0.0 0.0 346.64 160.72
+design__core__bbox                         3.36 3.92 343.28 156.8
+design__die__area                          55712
+design__core__area                         51967
+design__instance__count                    2087
+design__instance__count__stdcell           932
+design__instance__area                     51967
+design__instance__area__stdcell            15959.1
+design__instance__utilization              0.307101
+design__instance__utilization__stdcell     0.307101
+--- other floorplan/power keys:
+design__instance__area__class:fill_cell    36007.9
+design__instance__area__class:tap_cell     1527.86
+design__instance__count__class:fill_cell   1155
+design__instance__count__class:tap_cell    348
+design__power_grid_violation__count        0
+design__power_grid_violation__count__net:VGND 0
+design__power_grid_violation__count__net:VPWR 0
+design__rows                               39
+design__rows:GF018hv5v_mcu_sc7             39
+design_powergrid__drop__average__net:VGND__corner:nom_tt_025C_3v30 7.50913e-06
+design_powergrid__drop__average__net:VPWR__corner:nom_tt_025C_3v30 3.29999
+design_powergrid__drop__worst              6.25804e-05
+design_powergrid__drop__worst__net:VGND    4.22793e-05
+design_powergrid__drop__worst__net:VGND__corner:nom_tt_025C_3v30 4.22793e-05
+design_powergrid__drop__worst__net:VPWR    6.25804e-05
+design_powergrid__drop__worst__net:VPWR__corner:nom_tt_025C_3v30 6.25804e-05
+design_powergrid__voltage__worst           4.22793e-05
+design_powergrid__voltage__worst__net:VGND 4.22793e-05
+design_powergrid__voltage__worst__net:VGND__corner:nom_tt_025C_3v30 4.22793e-05
+design_powergrid__voltage__worst__net:VPWR 3.29994
+design_powergrid__voltage__worst__net:VPWR__corner:nom_tt_025C_3v30 3.29994
+power__internal__total                     0.0009815255180001259
+power__leakage__total                      8.534845363783461e-08
+power__switching__total                    0.0003395095409359783
+power__total                               0.0013211204204708338
+DIE_AREA                 [0, 0, 346.64, 160.72]
+FP_SIZING                absolute
+FP_CORE_UTIL             50
+PL_TARGET_DENSITY_PCT    60
+VDD_NETS                 None
+GND_NETS                 None
+FP_PDN_VPITCH            None
+FP_PDN_HPITCH            None
+FP_PDN_VWIDTH            None
+FP_PDN_HWIDTH            None

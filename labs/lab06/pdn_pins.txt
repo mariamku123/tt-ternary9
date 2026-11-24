@@ -1,0 +1,4 @@
+PDN net VGND: 20 x FOLLOWPIN on Metal1, 180 x STRIPE on Metal1, 180 x STRIPE on Metal2, 180 x STRIPE on Metal3, 9 x STRIPE on Metal4
+PDN net VPWR: 20 x FOLLOWPIN on Metal1, 180 x STRIPE on Metal1, 180 x STRIPE on Metal2, 180 x STRIPE on Metal3, 9 x STRIPE on Metal4
+Signal pins per side: {'top': 43} | total 43
+Tap cells: 426 | fill: 428 | logic cells: 506
