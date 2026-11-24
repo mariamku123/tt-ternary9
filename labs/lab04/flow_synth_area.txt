@@ -1,0 +1,2 @@
+      428 1.09E+04 cells
+   Chip area for module '\tt_um_ccen621': 10927.705600

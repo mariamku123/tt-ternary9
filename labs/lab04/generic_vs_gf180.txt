@@ -1,0 +1,123 @@
+################ ternary_conv
+---- GENERIC (technology-independent, no area)
+      378 cells
+      125   $_ANDNOT_
+        1   $_AND_
+       63   $_DFFE_PN0P_
+        2   $_DFF_PN0_
+       24   $_MUX_
+       13   $_NAND_
+        6   $_NOR_
+       23   $_NOT_
+       13   $_ORNOT_
+       48   $_OR_
+       13   $_XNOR_
+       47   $_XOR_
+---- GF180 (technology-dependent, real cells)
+      368 9.79E+03 cells
+        3   52.685   and2_1
+        2   43.904   and3_1
+        1   21.952   aoi211_1
+       23  403.917   aoi21_1
+       37  731.002   aoi22_1
+       63   553.19   clkinv_1
+       65 4.85E+03   dffrnq_1
+        6  171.226   mux2_1
+       64  702.464   nand2_1
+        3   46.099   nand3_1
+        1   19.757   nand4_1
+       17   223.91   nor2_1
+        2   35.123   nor3_1
+        3   65.856   nor4_1
+       26  456.602   oai21_1
+        8  193.178   oai31_1
+        1   17.562   or2_1
+        3   79.027   or4_1
+       18  513.677   xnor2_1
+       21   553.19   xor2_1
+        1    50.49   xor3_1
+   Chip area for module '\ternary_conv': 9786.201600
+################ conv_int4_base
+---- GENERIC (technology-independent, no area)
+      761 cells
+      251   $_ANDNOT_
+       37   $_AND_
+       42   $_DFFE_PN0P_
+        1   $_DFF_PN0_
+        3   $_MUX_
+       55   $_NAND_
+       11   $_NOR_
+       20   $_NOT_
+       31   $_ORNOT_
+       78   $_OR_
+       43   $_XNOR_
+      189   $_XOR_
+---- GF180 (technology-dependent, real cells)
+      731 1.64E+04 cells
+       32  561.971   and2_1
+        2   43.904   and3_1
+        2   48.294   and4_1
+        1   21.952   aoi211_1
+       35  614.656   aoi21_1
+       30  592.704   aoi22_1
+       62   544.41   clkinv_1
+       43 3.21E+03   dffrnq_1
+       14  399.526   mux2_1
+      160  1756.16   nand2_1
+        7  107.565   nand3_1
+       12  237.082   nand4_1
+       66  869.299   nor2_1
+        5   87.808   nor3_1
+        1   21.952   oai211_1
+       64 1.12E+03   oai21_1
+        4   87.808   oai22_1
+        2   48.294   oai31_1
+        3   79.027   oai32_1
+       26  456.602   or2_1
+       33  941.741   xnor2_1
+       13  684.902   xnor3_1
+       79  2081.05   xor2_1
+       35 1.77E+03   xor3_1
+   Chip area for module '\conv_int4_base': 16387.168000
+################ tt_um_ccen621
+---- GENERIC (technology-independent, no area)
+      449 cells
+      151   $_ANDNOT_
+        4   $_AND_
+       64   $_DFFE_PN0P_
+        2   $_DFF_PN0_
+       32   $_MUX_
+       19   $_NAND_
+       12   $_NOR_
+       26   $_NOT_
+       16   $_ORNOT_
+       58   $_OR_
+        9   $_XNOR_
+       55   $_XOR_
+---- GF180 (technology-dependent, real cells)
+      390 1.05E+04 cells
+        8  140.493   and2_1
+        2   43.904   and3_1
+       25   439.04   aoi21_1
+        1   24.147   aoi221_1
+       34  671.731   aoi22_1
+        1   13.171   buf_1
+       58  509.286   clkinv_1
+       66 4.93E+03   dffrnq_1
+        6  171.226   mux2_1
+       61  669.536   nand2_1
+        4   61.466   nand3_1
+        2   39.514   nand4_1
+       20  263.424   nor2_1
+        2   35.123   nor3_1
+        4   87.808   nor4_1
+        1   21.952   oai211_1
+       38  667.341   oai21_1
+        9  217.325   oai31_1
+        3   79.027   oai32_1
+        3   79.027   or4_1
+       14  399.526   xnor2_1
+        2   105.37   xnor3_1
+       19  500.506   xor2_1
+        6  302.938   xor3_1
+   Chip area for module '\tt_um_ccen621': 10468.908800

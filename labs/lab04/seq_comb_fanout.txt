@@ -1,0 +1,13 @@
+ternary_conv    sequential  65 cells     4850 um2 (49.6%) | combinational 303 cells     4935 um2
+conv_int4_base  sequential  43 cells     3210 um2 (19.6%) | combinational 688 cells    13177 um2
+tt_um_ccen621   sequential  66 cells     4930 um2 (47.1%) | combinational 323 cells     5543 um2
+
+Highest-fanout nets in the mapped top (tt_um_ccen621):
+    66 loads  clk
+    66 loads  rst_n
+    43 loads  _210_
+    23 loads  _001_
+    12 loads  _097_
+     8 loads  _084_
+     8 loads  _230_
+     8 loads  _260_

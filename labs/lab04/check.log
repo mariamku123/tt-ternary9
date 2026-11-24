@@ -1,0 +1,493 @@
+
+ /----------------------------------------------------------------------------\
+ |  yosys -- Yosys Open SYnthesis Suite                                       |
+ |  Copyright (C) 2012 - 2026  Claire Xenia Wolf <claire@yosyshq.com>         |
+ |  Distributed under an ISC-like license, type "license" to see terms        |
+ \----------------------------------------------------------------------------/
+ Yosys 0.62 (git sha1 7326bb7d6641500ecb285c291a54a662cb1e76cf, clang++ 21.1.2 -fPIC -O3)
+
+-- Running command `read_verilog -sv src/project.v src/ternary_conv.v; hierarchy -check -top tt_um_ccen621; proc; opt; check -assert; select -list t:$dlatch* t:$tribuf t:$mem*' --
+
+1. Executing Verilog-2005 frontend: src/project.v
+Parsing SystemVerilog input from `src/project.v' to AST representation.
+Generating RTLIL representation for module `\tt_um_ccen621'.
+Successfully finished Verilog frontend.
+
+2. Executing Verilog-2005 frontend: src/ternary_conv.v
+Parsing SystemVerilog input from `src/ternary_conv.v' to AST representation.
+Generating RTLIL representation for module `\ternary_conv'.
+Warning: Replacing memory \t with list of registers. See src/ternary_conv.v:55
+Warning: Replacing memory \x with list of registers. See src/ternary_conv.v:55
+Warning: Replacing memory \w with list of registers. See src/ternary_conv.v:55
+Warning: Replacing memory \tn with list of registers. See src/ternary_conv.v:39
+Successfully finished Verilog frontend.
+
+3. Executing HIERARCHY pass (managing design hierarchy).
+
+3.1. Analyzing design hierarchy..
+Top module:  \tt_um_ccen621
+Used module:     \ternary_conv
+Parameter \TAPS = 3
+Parameter \ACC_W = 12
+
+3.2. Executing AST frontend in derive mode using pre-parsed AST for module `\ternary_conv'.
+Parameter \TAPS = 3
+Parameter \ACC_W = 12
+Generating RTLIL representation for module `$paramod$719fd3a17d2c1c96d8b26194f8a502033a19d66f\ternary_conv'.
+Warning: Replacing memory \t with list of registers. See src/ternary_conv.v:55
+Warning: Replacing memory \x with list of registers. See src/ternary_conv.v:55
+Warning: Replacing memory \w with list of registers. See src/ternary_conv.v:55
+Warning: Replacing memory \tn with list of registers. See src/ternary_conv.v:39
+
+3.3. Analyzing design hierarchy..
+Top module:  \tt_um_ccen621
+Used module:     $paramod$719fd3a17d2c1c96d8b26194f8a502033a19d66f\ternary_conv
+
+3.4. Analyzing design hierarchy..
+Top module:  \tt_um_ccen621
+Used module:     $paramod$719fd3a17d2c1c96d8b26194f8a502033a19d66f\ternary_conv
+Removing unused module `\ternary_conv'.
+Removed 1 unused modules.
+
+4. Executing PROC pass (convert processes to netlists).
+
+4.1. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Cleaned up 0 empty switches.
+
+4.2. Executing PROC_RMDEAD pass (remove dead branches from decision trees).
+Marked 9 switch rules as full_case in process $proc$src/ternary_conv.v:53$151 in module $paramod$719fd3a17d2c1c96d8b26194f8a502033a19d66f\ternary_conv.
+Marked 6 switch rules as full_case in process $proc$src/ternary_conv.v:35$122 in module $paramod$719fd3a17d2c1c96d8b26194f8a502033a19d66f\ternary_conv.
+Removed a total of 0 dead cases.
+
+4.3. Executing PROC_PRUNE pass (remove redundant assignments in processes).
+Removed 2 redundant assignments.
+Promoted 20 assignments to connections.
+
+4.4. Executing PROC_INIT pass (extract init attributes).
+
+4.5. Executing PROC_ARST pass (detect async resets in processes).
+Found async reset \rst_n in `$paramod$719fd3a17d2c1c96d8b26194f8a502033a19d66f\ternary_conv.$proc$src/ternary_conv.v:53$151'.
+
+4.6. Executing PROC_ROM pass (convert switches to ROMs).
+Converted 0 switches.
+<suppressed ~19 debug messages>
+
+4.7. Executing PROC_MUX pass (convert decision trees to multiplexers).
+Creating decoders for process `$paramod$719fd3a17d2c1c96d8b26194f8a502033a19d66f\ternary_conv.$proc$src/ternary_conv.v:53$151'.
+     1/55: $4\i[31:0]
+     2/55: $4$mem2reg_wr$\w$src/ternary_conv.v:65$121_ADDR[1:0]$213
+     3/55: $4$mem2reg_wr$\w$src/ternary_conv.v:65$121_DATA[1:0]$214
+     4/55: $4$mem2reg_wr$\w$src/ternary_conv.v:65$120_ADDR[1:0]$206
+     5/55: $4$mem2reg_wr$\w$src/ternary_conv.v:65$120_DATA[1:0]$207
+     6/55: $4$mem2reg_wr$\w$src/ternary_conv.v:65$119_ADDR[1:0]$199
+     7/55: $4$mem2reg_wr$\w$src/ternary_conv.v:65$119_DATA[1:0]$200
+     8/55: $4$mem2reg_wr$\w$src/ternary_conv.v:65$118_ADDR[1:0]$192
+     9/55: $4$mem2reg_wr$\w$src/ternary_conv.v:65$118_DATA[1:0]$193
+    10/55: $3\k[31:0]
+    11/55: $3$mem2reg_wr$\w$src/ternary_conv.v:65$121_DATA[1:0]$188
+    12/55: $3$mem2reg_wr$\w$src/ternary_conv.v:65$121_ADDR[1:0]$187
+    13/55: $3$mem2reg_wr$\w$src/ternary_conv.v:65$120_DATA[1:0]$186
+    14/55: $3$mem2reg_wr$\w$src/ternary_conv.v:65$120_ADDR[1:0]$185
+    15/55: $3$mem2reg_wr$\w$src/ternary_conv.v:65$119_DATA[1:0]$184
+    16/55: $3$mem2reg_wr$\w$src/ternary_conv.v:65$119_ADDR[1:0]$183
+    17/55: $3$mem2reg_wr$\w$src/ternary_conv.v:65$118_DATA[1:0]$182
+    18/55: $3$mem2reg_wr$\w$src/ternary_conv.v:65$118_ADDR[1:0]$181
+    19/55: $3\i[31:0]
+    20/55: $2\i[31:0]
+    21/55: $2$mem2reg_wr$\w$src/ternary_conv.v:65$121_DATA[1:0]$179
+    22/55: $2$mem2reg_wr$\w$src/ternary_conv.v:65$121_ADDR[1:0]$178
+    23/55: $2$mem2reg_wr$\w$src/ternary_conv.v:65$120_DATA[1:0]$177
+    24/55: $2$mem2reg_wr$\w$src/ternary_conv.v:65$120_ADDR[1:0]$176
+    25/55: $2$mem2reg_wr$\w$src/ternary_conv.v:65$119_DATA[1:0]$175
+    26/55: $2$mem2reg_wr$\w$src/ternary_conv.v:65$119_ADDR[1:0]$174
+    27/55: $2$mem2reg_wr$\w$src/ternary_conv.v:65$118_DATA[1:0]$173
+    28/55: $2$mem2reg_wr$\w$src/ternary_conv.v:65$118_ADDR[1:0]$172
+    29/55: $2\k[31:0]
+    30/55: $1$mem2reg_wr$\w$src/ternary_conv.v:65$121_DATA[1:0]$168
+    31/55: $1$mem2reg_wr$\w$src/ternary_conv.v:65$121_ADDR[1:0]$167
+    32/55: $1$mem2reg_wr$\w$src/ternary_conv.v:65$120_DATA[1:0]$166
+    33/55: $1$mem2reg_wr$\w$src/ternary_conv.v:65$120_ADDR[1:0]$165
+    34/55: $1$mem2reg_wr$\w$src/ternary_conv.v:65$119_DATA[1:0]$164
+    35/55: $1$mem2reg_wr$\w$src/ternary_conv.v:65$119_ADDR[1:0]$163
+    36/55: $1$mem2reg_wr$\w$src/ternary_conv.v:65$118_DATA[1:0]$162
+    37/55: $1$mem2reg_wr$\w$src/ternary_conv.v:65$118_ADDR[1:0]$161
+    38/55: $1\k[31:0]
+    39/55: $1\i[31:0]
+    40/55: $0\pend[0:0]
+    41/55: $0\out_valid[0:0]
+    42/55: $0\t[2][8:0]
+    43/55: $0\t[1][8:0]
+    44/55: $0\t[0][8:0]
+    45/55: $0\x[2][7:0]
+    46/55: $0\x[1][7:0]
+    47/55: $0\x[0][7:0]
+    48/55: $0\w[2][1:0]
+    49/55: $0\w[1][1:0]
+    50/55: $0\w[0][1:0]
+    51/55: $0\any_r[0:0]
+    52/55: $0\wbyte[0:0]
+    53/55: $0\w_ready[0:0]
+    54/55: $0\all_skip[0:0]
+    55/55: $0\y[11:0]
+Creating decoders for process `$paramod$719fd3a17d2c1c96d8b26194f8a502033a19d66f\ternary_conv.$proc$src/ternary_conv.v:47$147'.
+Creating decoders for process `$paramod$719fd3a17d2c1c96d8b26194f8a502033a19d66f\ternary_conv.$proc$src/ternary_conv.v:35$122'.
+     1/6: $2\tn[2][8:0]
+     2/6: $1\tn[2][8:0]
+     3/6: $2\tn[1][8:0]
+     4/6: $1\tn[1][8:0]
+     5/6: $2\tn[0][8:0]
+     6/6: $1\tn[0][8:0]
+
+4.8. Executing PROC_DLATCH pass (convert process syncs to latches).
+No latch inferred for signal `$paramod$719fd3a17d2c1c96d8b26194f8a502033a19d66f\ternary_conv.\m' from process `$paramod$719fd3a17d2c1c96d8b26194f8a502033a19d66f\ternary_conv.$proc$src/ternary_conv.v:47$147'.
+No latch inferred for signal `$paramod$719fd3a17d2c1c96d8b26194f8a502033a19d66f\ternary_conv.\sum' from process `$paramod$719fd3a17d2c1c96d8b26194f8a502033a19d66f\ternary_conv.$proc$src/ternary_conv.v:47$147'.
+No latch inferred for signal `$paramod$719fd3a17d2c1c96d8b26194f8a502033a19d66f\ternary_conv.\j' from process `$paramod$719fd3a17d2c1c96d8b26194f8a502033a19d66f\ternary_conv.$proc$src/ternary_conv.v:35$122'.
+No latch inferred for signal `$paramod$719fd3a17d2c1c96d8b26194f8a502033a19d66f\ternary_conv.\act' from process `$paramod$719fd3a17d2c1c96d8b26194f8a502033a19d66f\ternary_conv.$proc$src/ternary_conv.v:35$122'.
+No latch inferred for signal `$paramod$719fd3a17d2c1c96d8b26194f8a502033a19d66f\ternary_conv.\xi' from process `$paramod$719fd3a17d2c1c96d8b26194f8a502033a19d66f\ternary_conv.$proc$src/ternary_conv.v:35$122'.
+No latch inferred for signal `$paramod$719fd3a17d2c1c96d8b26194f8a502033a19d66f\ternary_conv.\tn[0]' from process `$paramod$719fd3a17d2c1c96d8b26194f8a502033a19d66f\ternary_conv.$proc$src/ternary_conv.v:35$122'.
+No latch inferred for signal `$paramod$719fd3a17d2c1c96d8b26194f8a502033a19d66f\ternary_conv.\tn[1]' from process `$paramod$719fd3a17d2c1c96d8b26194f8a502033a19d66f\ternary_conv.$proc$src/ternary_conv.v:35$122'.
+No latch inferred for signal `$paramod$719fd3a17d2c1c96d8b26194f8a502033a19d66f\ternary_conv.\tn[2]' from process `$paramod$719fd3a17d2c1c96d8b26194f8a502033a19d66f\ternary_conv.$proc$src/ternary_conv.v:35$122'.
+
+4.9. Executing PROC_DFF pass (convert process syncs to FFs).
+Creating register for signal `$paramod$719fd3a17d2c1c96d8b26194f8a502033a19d66f\ternary_conv.\i' using process `$paramod$719fd3a17d2c1c96d8b26194f8a502033a19d66f\ternary_conv.$proc$src/ternary_conv.v:53$151'.
+  created $adff cell `$procdff$614' with positive edge clock and positive level reset.
+Creating register for signal `$paramod$719fd3a17d2c1c96d8b26194f8a502033a19d66f\ternary_conv.\y' using process `$paramod$719fd3a17d2c1c96d8b26194f8a502033a19d66f\ternary_conv.$proc$src/ternary_conv.v:53$151'.
+  created $adff cell `$procdff$619' with positive edge clock and positive level reset.
+Creating register for signal `$paramod$719fd3a17d2c1c96d8b26194f8a502033a19d66f\ternary_conv.\out_valid' using process `$paramod$719fd3a17d2c1c96d8b26194f8a502033a19d66f\ternary_conv.$proc$src/ternary_conv.v:53$151'.
+  created $adff cell `$procdff$624' with positive edge clock and positive level reset.
+Creating register for signal `$paramod$719fd3a17d2c1c96d8b26194f8a502033a19d66f\ternary_conv.\all_skip' using process `$paramod$719fd3a17d2c1c96d8b26194f8a502033a19d66f\ternary_conv.$proc$src/ternary_conv.v:53$151'.
+  created $adff cell `$procdff$629' with positive edge clock and positive level reset.
+Creating register for signal `$paramod$719fd3a17d2c1c96d8b26194f8a502033a19d66f\ternary_conv.\w_ready' using process `$paramod$719fd3a17d2c1c96d8b26194f8a502033a19d66f\ternary_conv.$proc$src/ternary_conv.v:53$151'.
+  created $adff cell `$procdff$634' with positive edge clock and positive level reset.
+Creating register for signal `$paramod$719fd3a17d2c1c96d8b26194f8a502033a19d66f\ternary_conv.\wbyte' using process `$paramod$719fd3a17d2c1c96d8b26194f8a502033a19d66f\ternary_conv.$proc$src/ternary_conv.v:53$151'.
+  created $adff cell `$procdff$639' with positive edge clock and positive level reset.
+Creating register for signal `$paramod$719fd3a17d2c1c96d8b26194f8a502033a19d66f\ternary_conv.\pend' using process `$paramod$719fd3a17d2c1c96d8b26194f8a502033a19d66f\ternary_conv.$proc$src/ternary_conv.v:53$151'.
+  created $adff cell `$procdff$644' with positive edge clock and positive level reset.
+Creating register for signal `$paramod$719fd3a17d2c1c96d8b26194f8a502033a19d66f\ternary_conv.\any_r' using process `$paramod$719fd3a17d2c1c96d8b26194f8a502033a19d66f\ternary_conv.$proc$src/ternary_conv.v:53$151'.
+  created $adff cell `$procdff$649' with positive edge clock and positive level reset.
+Creating register for signal `$paramod$719fd3a17d2c1c96d8b26194f8a502033a19d66f\ternary_conv.\k' using process `$paramod$719fd3a17d2c1c96d8b26194f8a502033a19d66f\ternary_conv.$proc$src/ternary_conv.v:53$151'.
+  created $dff cell `$procdff$656' with positive edge clock.
+Creating register for signal `$paramod$719fd3a17d2c1c96d8b26194f8a502033a19d66f\ternary_conv.\w[0]' using process `$paramod$719fd3a17d2c1c96d8b26194f8a502033a19d66f\ternary_conv.$proc$src/ternary_conv.v:53$151'.
+  created $adff cell `$procdff$661' with positive edge clock and positive level reset.
+Creating register for signal `$paramod$719fd3a17d2c1c96d8b26194f8a502033a19d66f\ternary_conv.\w[1]' using process `$paramod$719fd3a17d2c1c96d8b26194f8a502033a19d66f\ternary_conv.$proc$src/ternary_conv.v:53$151'.
+  created $adff cell `$procdff$666' with positive edge clock and positive level reset.
+Creating register for signal `$paramod$719fd3a17d2c1c96d8b26194f8a502033a19d66f\ternary_conv.\w[2]' using process `$paramod$719fd3a17d2c1c96d8b26194f8a502033a19d66f\ternary_conv.$proc$src/ternary_conv.v:53$151'.
+  created $adff cell `$procdff$671' with positive edge clock and positive level reset.
+Creating register for signal `$paramod$719fd3a17d2c1c96d8b26194f8a502033a19d66f\ternary_conv.\x[0]' using process `$paramod$719fd3a17d2c1c96d8b26194f8a502033a19d66f\ternary_conv.$proc$src/ternary_conv.v:53$151'.
+  created $adff cell `$procdff$676' with positive edge clock and positive level reset.
+Creating register for signal `$paramod$719fd3a17d2c1c96d8b26194f8a502033a19d66f\ternary_conv.\x[1]' using process `$paramod$719fd3a17d2c1c96d8b26194f8a502033a19d66f\ternary_conv.$proc$src/ternary_conv.v:53$151'.
+  created $adff cell `$procdff$681' with positive edge clock and positive level reset.
+Creating register for signal `$paramod$719fd3a17d2c1c96d8b26194f8a502033a19d66f\ternary_conv.\x[2]' using process `$paramod$719fd3a17d2c1c96d8b26194f8a502033a19d66f\ternary_conv.$proc$src/ternary_conv.v:53$151'.
+  created $adff cell `$procdff$686' with positive edge clock and positive level reset.
+Creating register for signal `$paramod$719fd3a17d2c1c96d8b26194f8a502033a19d66f\ternary_conv.\t[0]' using process `$paramod$719fd3a17d2c1c96d8b26194f8a502033a19d66f\ternary_conv.$proc$src/ternary_conv.v:53$151'.
+  created $adff cell `$procdff$691' with positive edge clock and positive level reset.
+Creating register for signal `$paramod$719fd3a17d2c1c96d8b26194f8a502033a19d66f\ternary_conv.\t[1]' using process `$paramod$719fd3a17d2c1c96d8b26194f8a502033a19d66f\ternary_conv.$proc$src/ternary_conv.v:53$151'.
+  created $adff cell `$procdff$696' with positive edge clock and positive level reset.
+Creating register for signal `$paramod$719fd3a17d2c1c96d8b26194f8a502033a19d66f\ternary_conv.\t[2]' using process `$paramod$719fd3a17d2c1c96d8b26194f8a502033a19d66f\ternary_conv.$proc$src/ternary_conv.v:53$151'.
+  created $adff cell `$procdff$701' with positive edge clock and positive level reset.
+Creating register for signal `$paramod$719fd3a17d2c1c96d8b26194f8a502033a19d66f\ternary_conv.$mem2reg_wr$\w$src/ternary_conv.v:65$118_ADDR' using process `$paramod$719fd3a17d2c1c96d8b26194f8a502033a19d66f\ternary_conv.$proc$src/ternary_conv.v:53$151'.
+  created $adff cell `$procdff$706' with positive edge clock and positive level reset.
+Creating register for signal `$paramod$719fd3a17d2c1c96d8b26194f8a502033a19d66f\ternary_conv.$mem2reg_wr$\w$src/ternary_conv.v:65$118_DATA' using process `$paramod$719fd3a17d2c1c96d8b26194f8a502033a19d66f\ternary_conv.$proc$src/ternary_conv.v:53$151'.
+  created $adff cell `$procdff$711' with positive edge clock and positive level reset.
+Creating register for signal `$paramod$719fd3a17d2c1c96d8b26194f8a502033a19d66f\ternary_conv.$mem2reg_wr$\w$src/ternary_conv.v:65$119_ADDR' using process `$paramod$719fd3a17d2c1c96d8b26194f8a502033a19d66f\ternary_conv.$proc$src/ternary_conv.v:53$151'.
+  created $adff cell `$procdff$716' with positive edge clock and positive level reset.
+Creating register for signal `$paramod$719fd3a17d2c1c96d8b26194f8a502033a19d66f\ternary_conv.$mem2reg_wr$\w$src/ternary_conv.v:65$119_DATA' using process `$paramod$719fd3a17d2c1c96d8b26194f8a502033a19d66f\ternary_conv.$proc$src/ternary_conv.v:53$151'.
+  created $adff cell `$procdff$721' with positive edge clock and positive level reset.
+Creating register for signal `$paramod$719fd3a17d2c1c96d8b26194f8a502033a19d66f\ternary_conv.$mem2reg_wr$\w$src/ternary_conv.v:65$120_ADDR' using process `$paramod$719fd3a17d2c1c96d8b26194f8a502033a19d66f\ternary_conv.$proc$src/ternary_conv.v:53$151'.
+  created $adff cell `$procdff$726' with positive edge clock and positive level reset.
+Creating register for signal `$paramod$719fd3a17d2c1c96d8b26194f8a502033a19d66f\ternary_conv.$mem2reg_wr$\w$src/ternary_conv.v:65$120_DATA' using process `$paramod$719fd3a17d2c1c96d8b26194f8a502033a19d66f\ternary_conv.$proc$src/ternary_conv.v:53$151'.
+  created $adff cell `$procdff$731' with positive edge clock and positive level reset.
+Creating register for signal `$paramod$719fd3a17d2c1c96d8b26194f8a502033a19d66f\ternary_conv.$mem2reg_wr$\w$src/ternary_conv.v:65$121_ADDR' using process `$paramod$719fd3a17d2c1c96d8b26194f8a502033a19d66f\ternary_conv.$proc$src/ternary_conv.v:53$151'.
+  created $adff cell `$procdff$736' with positive edge clock and positive level reset.
+Creating register for signal `$paramod$719fd3a17d2c1c96d8b26194f8a502033a19d66f\ternary_conv.$mem2reg_wr$\w$src/ternary_conv.v:65$121_DATA' using process `$paramod$719fd3a17d2c1c96d8b26194f8a502033a19d66f\ternary_conv.$proc$src/ternary_conv.v:53$151'.
+  created $adff cell `$procdff$741' with positive edge clock and positive level reset.
+
+4.10. Executing PROC_MEMWR pass (convert process memory writes to cells).
+
+4.11. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Found and cleaned up 13 empty switches in `$paramod$719fd3a17d2c1c96d8b26194f8a502033a19d66f\ternary_conv.$proc$src/ternary_conv.v:53$151'.
+Removing empty process `$paramod$719fd3a17d2c1c96d8b26194f8a502033a19d66f\ternary_conv.$proc$src/ternary_conv.v:53$151'.
+Removing empty process `$paramod$719fd3a17d2c1c96d8b26194f8a502033a19d66f\ternary_conv.$proc$src/ternary_conv.v:47$147'.
+Found and cleaned up 6 empty switches in `$paramod$719fd3a17d2c1c96d8b26194f8a502033a19d66f\ternary_conv.$proc$src/ternary_conv.v:35$122'.
+Removing empty process `$paramod$719fd3a17d2c1c96d8b26194f8a502033a19d66f\ternary_conv.$proc$src/ternary_conv.v:35$122'.
+Cleaned up 19 empty switches.
+
+4.12. Executing OPT_EXPR pass (perform const folding).
+Optimizing module $paramod$719fd3a17d2c1c96d8b26194f8a502033a19d66f\ternary_conv.
+<suppressed ~68 debug messages>
+Optimizing module tt_um_ccen621.
+<suppressed ~2 debug messages>
+
+5. Executing OPT pass (performing simple optimizations).
+
+5.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module $paramod$719fd3a17d2c1c96d8b26194f8a502033a19d66f\ternary_conv.
+<suppressed ~19 debug messages>
+Optimizing module tt_um_ccen621.
+
+5.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `$paramod$719fd3a17d2c1c96d8b26194f8a502033a19d66f\ternary_conv'.
+Computing hashes of 243 cells of `$paramod$719fd3a17d2c1c96d8b26194f8a502033a19d66f\ternary_conv'.
+Finding duplicate cells in `$paramod$719fd3a17d2c1c96d8b26194f8a502033a19d66f\ternary_conv'.
+Computing hashes of 204 cells of `$paramod$719fd3a17d2c1c96d8b26194f8a502033a19d66f\ternary_conv'.
+Finding duplicate cells in `$paramod$719fd3a17d2c1c96d8b26194f8a502033a19d66f\ternary_conv'.
+<suppressed ~117 debug messages>
+Finding identical cells in module `\tt_um_ccen621'.
+Computing hashes of 7 cells of `\tt_um_ccen621'.
+Finding duplicate cells in `\tt_um_ccen621'.
+Removed a total of 39 cells.
+
+5.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module $paramod$719fd3a17d2c1c96d8b26194f8a502033a19d66f\ternary_conv..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+    dead port 2/2 on $mux $procmux$605.
+    dead port 2/2 on $mux $procmux$596.
+    dead port 2/2 on $mux $procmux$587.
+    dead port 1/2 on $mux $procmux$386.
+    dead port 2/2 on $mux $procmux$386.
+    dead port 1/2 on $mux $procmux$383.
+    dead port 2/2 on $mux $procmux$383.
+    dead port 1/2 on $mux $procmux$380.
+    dead port 2/2 on $mux $procmux$380.
+    dead port 1/2 on $mux $procmux$377.
+    dead port 2/2 on $mux $procmux$377.
+    dead port 1/2 on $mux $procmux$374.
+    dead port 2/2 on $mux $procmux$374.
+    dead port 1/2 on $mux $procmux$371.
+    dead port 2/2 on $mux $procmux$371.
+    dead port 1/2 on $mux $procmux$368.
+    dead port 2/2 on $mux $procmux$368.
+    dead port 1/2 on $mux $procmux$365.
+    dead port 2/2 on $mux $procmux$365.
+    dead port 1/2 on $mux $procmux$359.
+    dead port 1/2 on $mux $procmux$353.
+    dead port 2/2 on $mux $procmux$353.
+    dead port 1/2 on $mux $procmux$350.
+    dead port 2/2 on $mux $procmux$350.
+    dead port 1/2 on $mux $procmux$347.
+    dead port 2/2 on $mux $procmux$347.
+    dead port 1/2 on $mux $procmux$344.
+    dead port 2/2 on $mux $procmux$344.
+    dead port 1/2 on $mux $procmux$341.
+    dead port 2/2 on $mux $procmux$341.
+    dead port 1/2 on $mux $procmux$338.
+    dead port 2/2 on $mux $procmux$338.
+    dead port 1/2 on $mux $procmux$335.
+    dead port 2/2 on $mux $procmux$335.
+    dead port 1/2 on $mux $procmux$332.
+    dead port 2/2 on $mux $procmux$332.
+    dead port 1/2 on $mux $procmux$329.
+    dead port 2/2 on $mux $procmux$329.
+    dead port 1/2 on $mux $procmux$326.
+    dead port 2/2 on $mux $procmux$326.
+    dead port 1/2 on $mux $procmux$323.
+    dead port 2/2 on $mux $procmux$323.
+    dead port 1/2 on $mux $procmux$320.
+    dead port 2/2 on $mux $procmux$320.
+    dead port 1/2 on $mux $procmux$317.
+    dead port 2/2 on $mux $procmux$317.
+    dead port 1/2 on $mux $procmux$314.
+    dead port 2/2 on $mux $procmux$314.
+    dead port 1/2 on $mux $procmux$311.
+    dead port 2/2 on $mux $procmux$311.
+    dead port 1/2 on $mux $procmux$308.
+    dead port 2/2 on $mux $procmux$308.
+    dead port 1/2 on $mux $procmux$305.
+    dead port 1/2 on $mux $procmux$299.
+    dead port 2/2 on $mux $procmux$299.
+    dead port 1/2 on $mux $procmux$296.
+    dead port 2/2 on $mux $procmux$296.
+    dead port 1/2 on $mux $procmux$294.
+    dead port 2/2 on $mux $procmux$294.
+    dead port 1/2 on $mux $procmux$290.
+    dead port 2/2 on $mux $procmux$290.
+    dead port 1/2 on $mux $procmux$287.
+    dead port 2/2 on $mux $procmux$287.
+    dead port 1/2 on $mux $procmux$285.
+    dead port 2/2 on $mux $procmux$285.
+    dead port 1/2 on $mux $procmux$281.
+    dead port 2/2 on $mux $procmux$281.
+    dead port 1/2 on $mux $procmux$278.
+    dead port 2/2 on $mux $procmux$278.
+    dead port 1/2 on $mux $procmux$276.
+    dead port 2/2 on $mux $procmux$276.
+    dead port 1/2 on $mux $procmux$272.
+    dead port 2/2 on $mux $procmux$272.
+    dead port 1/2 on $mux $procmux$269.
+    dead port 2/2 on $mux $procmux$269.
+    dead port 1/2 on $mux $procmux$267.
+    dead port 2/2 on $mux $procmux$267.
+    dead port 1/2 on $mux $procmux$263.
+    dead port 2/2 on $mux $procmux$263.
+    dead port 1/2 on $mux $procmux$260.
+    dead port 2/2 on $mux $procmux$260.
+    dead port 1/2 on $mux $procmux$258.
+    dead port 2/2 on $mux $procmux$258.
+    dead port 1/2 on $mux $procmux$254.
+    dead port 2/2 on $mux $procmux$254.
+    dead port 1/2 on $mux $procmux$251.
+    dead port 2/2 on $mux $procmux$251.
+    dead port 1/2 on $mux $procmux$249.
+    dead port 2/2 on $mux $procmux$249.
+    dead port 1/2 on $mux $procmux$245.
+    dead port 2/2 on $mux $procmux$245.
+    dead port 1/2 on $mux $procmux$242.
+    dead port 2/2 on $mux $procmux$242.
+    dead port 1/2 on $mux $procmux$240.
+    dead port 2/2 on $mux $procmux$240.
+    dead port 1/2 on $mux $procmux$236.
+    dead port 2/2 on $mux $procmux$236.
+    dead port 1/2 on $mux $procmux$233.
+    dead port 2/2 on $mux $procmux$233.
+    dead port 1/2 on $mux $procmux$231.
+    dead port 2/2 on $mux $procmux$231.
+    dead port 1/2 on $mux $procmux$227.
+    dead port 1/2 on $mux $procmux$224.
+Running muxtree optimizer on module \tt_um_ccen621..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 103 multiplexer ports.
+<suppressed ~247 debug messages>
+
+5.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module $paramod$719fd3a17d2c1c96d8b26194f8a502033a19d66f\ternary_conv.
+  Optimizing cells in module \tt_um_ccen621.
+Performed a total of 0 changes.
+
+5.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `$paramod$719fd3a17d2c1c96d8b26194f8a502033a19d66f\ternary_conv'.
+Computing hashes of 149 cells of `$paramod$719fd3a17d2c1c96d8b26194f8a502033a19d66f\ternary_conv'.
+Finding duplicate cells in `$paramod$719fd3a17d2c1c96d8b26194f8a502033a19d66f\ternary_conv'.
+Finding identical cells in module `\tt_um_ccen621'.
+Computing hashes of 7 cells of `\tt_um_ccen621'.
+Finding duplicate cells in `\tt_um_ccen621'.
+Removed a total of 0 cells.
+
+5.6. Executing OPT_DFF pass (perform DFF optimizations).
+Adding EN signal on $procdff$681 ($adff) from module $paramod$719fd3a17d2c1c96d8b26194f8a502033a19d66f\ternary_conv (D = $procmux$445_Y, Q = \x[1]).
+Adding EN signal on $procdff$649 ($adff) from module $paramod$719fd3a17d2c1c96d8b26194f8a502033a19d66f\ternary_conv (D = $reduce_or$src/ternary_conv.v:72$219_Y, Q = \any_r).
+Adding EN signal on $procdff$666 ($adff) from module $paramod$719fd3a17d2c1c96d8b26194f8a502033a19d66f\ternary_conv (D = $procmux$505_Y, Q = \w[1]).
+Adding EN signal on $procdff$696 ($adff) from module $paramod$719fd3a17d2c1c96d8b26194f8a502033a19d66f\ternary_conv (D = $procmux$418_Y, Q = \t[1]).
+Adding EN signal on $procdff$629 ($adff) from module $paramod$719fd3a17d2c1c96d8b26194f8a502033a19d66f\ternary_conv (D = $procmux$576_Y, Q = \all_skip).
+Adding EN signal on $procdff$676 ($adff) from module $paramod$719fd3a17d2c1c96d8b26194f8a502033a19d66f\ternary_conv (D = $procmux$454_Y, Q = \x[0]).
+Adding EN signal on $procdff$691 ($adff) from module $paramod$719fd3a17d2c1c96d8b26194f8a502033a19d66f\ternary_conv (D = $procmux$427_Y, Q = \t[0]).
+Adding EN signal on $procdff$634 ($adff) from module $paramod$719fd3a17d2c1c96d8b26194f8a502033a19d66f\ternary_conv (D = 1'1, Q = \w_ready).
+Adding EN signal on $procdff$656 ($dff) from module $paramod$719fd3a17d2c1c96d8b26194f8a502033a19d66f\ternary_conv (D = $3\k[31:0], Q = \k).
+Adding EN signal on $procdff$639 ($adff) from module $paramod$719fd3a17d2c1c96d8b26194f8a502033a19d66f\ternary_conv (D = $procmux$557_Y, Q = \wbyte).
+Adding EN signal on $procdff$686 ($adff) from module $paramod$719fd3a17d2c1c96d8b26194f8a502033a19d66f\ternary_conv (D = $procmux$436_Y, Q = \x[2]).
+Adding EN signal on $procdff$701 ($adff) from module $paramod$719fd3a17d2c1c96d8b26194f8a502033a19d66f\ternary_conv (D = $procmux$409_Y, Q = \t[2]).
+Adding EN signal on $procdff$619 ($adff) from module $paramod$719fd3a17d2c1c96d8b26194f8a502033a19d66f\ternary_conv (D = $procmux$581_Y, Q = \y).
+Adding EN signal on $procdff$671 ($adff) from module $paramod$719fd3a17d2c1c96d8b26194f8a502033a19d66f\ternary_conv (D = $procmux$475_Y, Q = \w[2]).
+Adding EN signal on $procdff$661 ($adff) from module $paramod$719fd3a17d2c1c96d8b26194f8a502033a19d66f\ternary_conv (D = $procmux$539_Y, Q = \w[0]).
+Adding EN signal on $procdff$614 ($adff) from module $paramod$719fd3a17d2c1c96d8b26194f8a502033a19d66f\ternary_conv (D = $procmux$362_Y, Q = \i).
+Setting constant 1-bit at position 0 on $procdff$721 ($adff) from module $paramod$719fd3a17d2c1c96d8b26194f8a502033a19d66f\ternary_conv.
+Setting constant 1-bit at position 1 on $procdff$721 ($adff) from module $paramod$719fd3a17d2c1c96d8b26194f8a502033a19d66f\ternary_conv.
+
+5.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module $paramod$719fd3a17d2c1c96d8b26194f8a502033a19d66f\ternary_conv..
+Finding unused cells or wires in module \tt_um_ccen621..
+Removed 40 unused cells and 383 unused wires.
+<suppressed ~47 debug messages>
+
+5.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module $paramod$719fd3a17d2c1c96d8b26194f8a502033a19d66f\ternary_conv.
+<suppressed ~15 debug messages>
+Optimizing module tt_um_ccen621.
+
+5.9. Rerunning OPT passes. (Maybe there is more to do..)
+
+5.10. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module $paramod$719fd3a17d2c1c96d8b26194f8a502033a19d66f\ternary_conv..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module \tt_um_ccen621..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~135 debug messages>
+
+5.11. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module $paramod$719fd3a17d2c1c96d8b26194f8a502033a19d66f\ternary_conv.
+  Optimizing cells in module \tt_um_ccen621.
+Performed a total of 0 changes.
+
+5.12. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `$paramod$719fd3a17d2c1c96d8b26194f8a502033a19d66f\ternary_conv'.
+Computing hashes of 137 cells of `$paramod$719fd3a17d2c1c96d8b26194f8a502033a19d66f\ternary_conv'.
+Finding duplicate cells in `$paramod$719fd3a17d2c1c96d8b26194f8a502033a19d66f\ternary_conv'.
+Computing hashes of 123 cells of `$paramod$719fd3a17d2c1c96d8b26194f8a502033a19d66f\ternary_conv'.
+Finding duplicate cells in `$paramod$719fd3a17d2c1c96d8b26194f8a502033a19d66f\ternary_conv'.
+Computing hashes of 116 cells of `$paramod$719fd3a17d2c1c96d8b26194f8a502033a19d66f\ternary_conv'.
+Finding duplicate cells in `$paramod$719fd3a17d2c1c96d8b26194f8a502033a19d66f\ternary_conv'.
+<suppressed ~63 debug messages>
+Finding identical cells in module `\tt_um_ccen621'.
+Computing hashes of 7 cells of `\tt_um_ccen621'.
+Finding duplicate cells in `\tt_um_ccen621'.
+Removed a total of 21 cells.
+
+5.13. Executing OPT_DFF pass (perform DFF optimizations).
+
+5.14. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module $paramod$719fd3a17d2c1c96d8b26194f8a502033a19d66f\ternary_conv..
+Finding unused cells or wires in module \tt_um_ccen621..
+Removed 0 unused cells and 29 unused wires.
+<suppressed ~1 debug messages>
+
+5.15. Executing OPT_EXPR pass (perform const folding).
+Optimizing module $paramod$719fd3a17d2c1c96d8b26194f8a502033a19d66f\ternary_conv.
+Optimizing module tt_um_ccen621.
+
+5.16. Rerunning OPT passes. (Maybe there is more to do..)
+
+5.17. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module $paramod$719fd3a17d2c1c96d8b26194f8a502033a19d66f\ternary_conv..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module \tt_um_ccen621..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~135 debug messages>
+
+5.18. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module $paramod$719fd3a17d2c1c96d8b26194f8a502033a19d66f\ternary_conv.
+  Optimizing cells in module \tt_um_ccen621.
+Performed a total of 0 changes.
+
+5.19. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `$paramod$719fd3a17d2c1c96d8b26194f8a502033a19d66f\ternary_conv'.
+Computing hashes of 116 cells of `$paramod$719fd3a17d2c1c96d8b26194f8a502033a19d66f\ternary_conv'.
+Finding duplicate cells in `$paramod$719fd3a17d2c1c96d8b26194f8a502033a19d66f\ternary_conv'.
+Finding identical cells in module `\tt_um_ccen621'.
+Computing hashes of 7 cells of `\tt_um_ccen621'.
+Finding duplicate cells in `\tt_um_ccen621'.
+Removed a total of 0 cells.
+
+5.20. Executing OPT_DFF pass (perform DFF optimizations).
+
+5.21. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module $paramod$719fd3a17d2c1c96d8b26194f8a502033a19d66f\ternary_conv..
+Finding unused cells or wires in module \tt_um_ccen621..
+
+5.22. Executing OPT_EXPR pass (perform const folding).
+Optimizing module $paramod$719fd3a17d2c1c96d8b26194f8a502033a19d66f\ternary_conv.
+Optimizing module tt_um_ccen621.
+
+5.23. Finished fast OPT passes. (There is nothing left to do.)
+
+6. Executing CHECK pass (checking for obvious problems).
+Checking module $paramod$719fd3a17d2c1c96d8b26194f8a502033a19d66f\ternary_conv...
+Checking module tt_um_ccen621...
+Found and reported 0 problems.
+
+Warnings: 4 unique messages, 8 total
+End of script. Logfile hash: 98f5b4e8f2, CPU: user 0.08s system 0.06s, MEM: 26.81 MB peak
+Yosys 0.62 (git sha1 7326bb7d6641500ecb285c291a54a662cb1e76cf, clang++ 21.1.2 -fPIC -O3)
+Time spent: 26% 1x hierarchy (0 sec), 19% 1x proc_mux (0 sec), ...

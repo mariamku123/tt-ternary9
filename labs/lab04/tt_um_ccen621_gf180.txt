@@ -1,0 +1,46 @@
+
+8. Printing statistics.
+
+=== tt_um_ccen621 ===
+
+        +----------Local Count, excluding submodules.
+        |        +-Local Area, excluding submodules.
+        |        | 
+      352        - wires
+      537        - wire bits
+       38        - public wires
+      223        - public wire bits
+        8        - ports
+       43        - port bits
+      390 1.05E+04 cells
+        1        -   $scopeinfo
+        8  140.493   gf180mcu_fd_sc_mcu7t5v0__and2_1
+        2   43.904   gf180mcu_fd_sc_mcu7t5v0__and3_1
+       25   439.04   gf180mcu_fd_sc_mcu7t5v0__aoi21_1
+        1   24.147   gf180mcu_fd_sc_mcu7t5v0__aoi221_1
+       34  671.731   gf180mcu_fd_sc_mcu7t5v0__aoi22_1
+        1   13.171   gf180mcu_fd_sc_mcu7t5v0__buf_1
+       58  509.286   gf180mcu_fd_sc_mcu7t5v0__clkinv_1
+       66 4.93E+03   gf180mcu_fd_sc_mcu7t5v0__dffrnq_1
+        6  171.226   gf180mcu_fd_sc_mcu7t5v0__mux2_1
+       61  669.536   gf180mcu_fd_sc_mcu7t5v0__nand2_1
+        4   61.466   gf180mcu_fd_sc_mcu7t5v0__nand3_1
+        2   39.514   gf180mcu_fd_sc_mcu7t5v0__nand4_1
+       20  263.424   gf180mcu_fd_sc_mcu7t5v0__nor2_1
+        2   35.123   gf180mcu_fd_sc_mcu7t5v0__nor3_1
+        4   87.808   gf180mcu_fd_sc_mcu7t5v0__nor4_1
+        1   21.952   gf180mcu_fd_sc_mcu7t5v0__oai211_1
+       38  667.341   gf180mcu_fd_sc_mcu7t5v0__oai21_1
+        9  217.325   gf180mcu_fd_sc_mcu7t5v0__oai31_1
+        3   79.027   gf180mcu_fd_sc_mcu7t5v0__oai32_1
+        3   79.027   gf180mcu_fd_sc_mcu7t5v0__or4_1
+       14  399.526   gf180mcu_fd_sc_mcu7t5v0__xnor2_1
+        2   105.37   gf180mcu_fd_sc_mcu7t5v0__xnor3_1
+       19  500.506   gf180mcu_fd_sc_mcu7t5v0__xor2_1
+        6  302.938   gf180mcu_fd_sc_mcu7t5v0__xor3_1
+
+   Area for cell type $scopeinfo is unknown!
+
+   Chip area for module '\tt_um_ccen621': 10468.908800
+     of which used for sequential elements: 4926.028800 (47.05%)
+

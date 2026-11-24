@@ -1,0 +1,3 @@
+ternary_conv    generic:   378 cells | GF180:       cells, area 9786.201600 um2
+conv_int4_base  generic:   761 cells | GF180:       cells, area 16387.168000 um2
+tt_um_ccen621   generic:   449 cells | GF180:       cells, area 10468.908800 um2
