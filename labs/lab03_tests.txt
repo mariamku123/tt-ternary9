@@ -1,0 +1,11 @@
+                                                        ** test.test_reset                  PASS         180.00           0.00     256227.76  **
+                                                        ** test.test_all_codes              PASS       23222.00           0.05     480870.35  **
+                                                        ** test.test_directed               PASS        1302.00           0.00     526102.91  **
+                                                        ** test.test_reload                 PASS         582.00           0.00     568494.84  **
+                                                        ** test.test_random                 PASS       40582.00           0.09     471551.59  **
+                                                        ** test.test_back_to_back           PASS       12420.00           0.03     430421.11  **
+                                                        ** test.test_walking                PASS        1502.00           0.00     513353.69  **
+                                                        ** test.test_clear_pending          PASS         542.00           0.00     576865.15  **
+                                                        ** test.test_reset_under_load       PASS         702.00           0.00     600270.38  **
+                                                        ** test.test_zz_coverage            PASS           0.00           0.00          0.00  **
+                                                        ** TESTS=10 PASS=10 FAIL=0 SKIP=0              81034.01           0.18     462682.72  **
