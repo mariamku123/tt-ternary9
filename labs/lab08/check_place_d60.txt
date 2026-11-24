@@ -1,0 +1,8 @@
+==== check_placement (overlaps, off-site, off-row cells)
+==== 5 most crowded rows (density % of row width, excl. fill/endcap; y in um)
+  y= 297.9   55.0%
+  y= 290.1   50.6%
+  y= 282.2   47.3%
+  y= 133.3   46.6%
+  y= 274.4   42.3%
+  emptiest row:   0.0%

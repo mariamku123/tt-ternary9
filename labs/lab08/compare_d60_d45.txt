@@ -1,0 +1,14 @@
+metric                                                      d=60%        d=45%
+design__instance__count                                      2087         2221
+design__instance__area                                      51967        51967
+design__instance__utilization                            0.307101     0.307946
+route__wirelength                                           16298        17817
+route__vias                                                  3031         3020
+detailedplace__design__instance__displacement__max           None         None
+timing__setup__ws                                      0.65426421   3.34355486
+timing__hold__ws                                       0.45449689   0.41881288
+timing__setup__ws__corner:nom_ss_125C_3v00             1.23270996   4.02610578
+route__drc_errors                                               0            0
+magic__drc_error__count                                         0            0
+design__lvs_error__count                                        0            0
+antenna__violating__nets__count                              None         None

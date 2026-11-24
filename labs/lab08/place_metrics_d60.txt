@@ -1,0 +1,13 @@
+step                                          count       area utilizatio  estimated         ws         ws setup_buff hold_buffe      total        max
+02-checker-linttimingconstructs                   -          -          -          -          -          -          -          -          -          -
+17-odb-manualmacroplacement                     428    10927.7       0.21          -      11.48       0.38          -          -          -          -
+24-openroad-globalplacementskipio               854      12798       0.25          -      11.48       0.38          -          -          -          -
+25-openroad-ioplacement                         854      12798       0.25          -      11.48       0.38          -          -          -          -
+26-odb-customioplacement                        854      12798       0.25          -      11.48       0.38          -          -          -          -
+28-openroad-globalplacement                     854      12798       0.25          -      11.48       0.38          -          -          -          -
+32-openroad-repairdesignpostgpl                 917    14865.9       0.29    14743.4      20.56       0.91          -          -    2185.85      21.62
+33-odb-manualglobalplacement                    917    14865.9       0.29    14743.4      20.56       0.91          -          -    2185.85      21.62
+34-openroad-detailedplacement                   917    14865.9       0.29    14743.4      20.56       0.91          -          -          0          0
+35-openroad-cts                                 932    15959.1       0.31    15818.4      20.56       0.91          -          -     365.48       11.2
+37-openroad-resizertimingpostcts                932    15959.1       0.31    15818.4      17.92       0.94          0          0          0          0
+42-openroad-repairantennas                      932    15959.1       0.31    15818.4      17.92       0.94          0          0          0          0
