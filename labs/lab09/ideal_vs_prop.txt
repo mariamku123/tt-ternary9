@@ -1,0 +1,6 @@
+stage                           setup ss   hold ss  setup tt   hold tt
+after placement (ideal clk)       11.483     2.001    20.539     0.886
+after CTS (propagated)            11.483     2.001    19.491     0.909
+after post-CTS resize             11.483     2.001    19.491     0.909
+after global route                11.483     2.001    18.900     0.942
+final post-route                   4.026     2.138    17.868     0.926
