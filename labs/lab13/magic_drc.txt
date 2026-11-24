@@ -1,0 +1,14 @@
+tt_um_ccen621
+----------------------------------------
+[INFO] COUNT: 0
+[INFO] Should be divided by 3 or 4
+
+Sourcing design .magicrc for technology gf180mcuD ...
+Input style import: scaleFactor=10, multiplier=2
+Scaled tech values by 10 / 1 to match internal grid scaling
+CIF file read error: Warning:  Cell tt_um_ccen621 boundary was redefined.
+DRC style is now "drc(full)"
+Loading DRC CIF style.
+No errors found.
+[INFO] COUNT: 0
+[INFO] Saving mag view with DRC errors (/home/mariam/ccen621/ternary9/runs/wokwi/62-magic-drc/views/tt_um_ccen621.drc.mag)

@@ -1,0 +1,12 @@
+Cell pin lists are equivalent.
+Cell pin lists are equivalent.
+Cell pin lists are equivalent.
+Cell pin lists are equivalent.
+Cell pin lists are equivalent.
+Cell pin lists are equivalent.
+Cell pin lists are equivalent.
+Number of devices: 494                     |Number of devices: 494                     
+Number of nets: 505                        |Number of nets: 505                        
+Netlists match uniquely.
+Cell pin lists are equivalent.
+Final result: Circuits match uniquely.
