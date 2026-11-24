@@ -33,7 +33,7 @@ Load: hold load_w=1 and send ceil(TAPS/4) bytes with strobe pulses (tap 0 first 
 clk 25 MHz; rst_n active low (clears weights too); ena unused.
 
 ## Timing
-One activation strobe -> shift x into window -> y registered on next clock with out_valid=1 (fixed 1-cycle latency).
+One activation strobe -> shift x into window -> 2-stage pipeline: tap terms registered, then summed; out_valid=1 with y 2 clocks after the strobe (fixed 2-cycle latency).
 Window starts as zeros (zero padding at the boundary). Throughput: 1 sample per strobe (up to 1/cycle).
 
 ## Baseline for comparison

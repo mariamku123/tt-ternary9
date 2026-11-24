@@ -1,0 +1,8 @@
+   300.00ns INFO     cocotb.tb                          x=10 -> Y=10 (valid after 2 falling edges)
+   420.00ns INFO     cocotb.tb                          x=20 -> Y=20 (valid after 2 falling edges)
+   540.00ns INFO     cocotb.tb                          x=30 -> Y=20 (valid after 2 falling edges)
+  1740.00ns INFO     cocotb.tb                          bring-up procedure steps 1-6 PASS
+  2560.00ns INFO     cocotb.tb                          illegal/ignored transactions a-c PASS
+                                                        ** test_bringup.bringup_procedure      PASS        1740.00           0.00     386958.09  **
+                                                        ** test_bringup.illegal_transactions   PASS         820.00           0.00     519600.01  **
+                                                        ** TESTS=2 PASS=2 FAIL=0 SKIP=0                    2560.00           0.01     334997.20  **

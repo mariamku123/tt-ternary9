@@ -1,0 +1,25 @@
+module tt_um_ccen621 (clk,
+ ena,
+ rst_n,
+ VPWR,
+ VGND,
+ ui_in,
+ uio_in,
+ uio_oe,
+ uio_out,
+ uo_out);
+12
+ assign uio_oe[0] = net;
+ assign uio_oe[1] = net47;
+ assign uio_oe[2] = net48;
+ assign uio_oe[3] = net49;
+ assign uio_oe[4] = net54;
+ assign uio_oe[5] = net55;
+ assign uio_oe[6] = net56;
+ assign uio_oe[7] = net57;
+ assign uio_out[0] = net50;
+ assign uio_out[1] = net51;
+ assign uio_out[2] = net52;
+ assign uio_out[3] = net53;
+2
+PINS 45 ;
