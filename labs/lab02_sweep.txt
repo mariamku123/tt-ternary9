@@ -1,18 +1,9 @@
-######## TAPS=3 ACC_W=12
-                                                        ** TESTS=1 PASS=1 FAIL=0 SKIP=0              33260.00           0.03    1030835.49  **
-######## TAPS=3 ACC_W=16
-                                                        ** TESTS=1 PASS=1 FAIL=0 SKIP=0              33260.00           0.03    1003110.03  **
-######## TAPS=3 ACC_W=20
-                                                        ** TESTS=1 PASS=1 FAIL=0 SKIP=0              33260.00           0.03    1042428.44  **
-######## TAPS=5 ACC_W=12
-                                                        ** TESTS=1 PASS=1 FAIL=0 SKIP=0              34180.00           0.04     970949.69  **
-######## TAPS=5 ACC_W=16
-                                                        ** TESTS=1 PASS=1 FAIL=0 SKIP=0              34180.00           0.04     973060.43  **
-######## TAPS=5 ACC_W=20
-                                                        ** TESTS=1 PASS=1 FAIL=0 SKIP=0              34180.00           0.04     969378.83  **
-######## TAPS=7 ACC_W=12
-                                                        ** TESTS=1 PASS=1 FAIL=0 SKIP=0              34660.00           0.04     923440.79  **
-######## TAPS=7 ACC_W=16
-                                                        ** TESTS=1 PASS=1 FAIL=0 SKIP=0              34660.00           0.04     929391.95  **
-######## TAPS=7 ACC_W=20
-                                                        ** TESTS=1 PASS=1 FAIL=0 SKIP=0              34660.00           0.04     940036.29  **
+                                                        ** TESTS=1 PASS=1 FAIL=0 SKIP=0              33260.00           0.04     907157.43  **
+                                                        ** TESTS=1 PASS=1 FAIL=0 SKIP=0              33260.00           0.04     918228.27  **
+                                                        ** TESTS=1 PASS=1 FAIL=0 SKIP=0              33260.00           0.04     908171.05  **
+                                                        ** TESTS=1 PASS=1 FAIL=0 SKIP=0              34180.00           0.04     852974.39  **
+                                                        ** TESTS=1 PASS=1 FAIL=0 SKIP=0              34180.00           0.04     833371.17  **
+                                                        ** TESTS=1 PASS=1 FAIL=0 SKIP=0              34180.00           0.04     791960.04  **
+                                                        ** TESTS=1 PASS=1 FAIL=0 SKIP=0              34660.00           0.05     762876.18  **
+                                                        ** TESTS=1 PASS=1 FAIL=0 SKIP=0              34660.00           0.04     781682.75  **
+                                                        ** TESTS=1 PASS=1 FAIL=0 SKIP=0              34660.00           0.04     778255.55  **
