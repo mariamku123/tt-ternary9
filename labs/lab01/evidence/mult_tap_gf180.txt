@@ -1,0 +1,34 @@
+
+5. Printing statistics.
+
+=== mult_tap ===
+
+        +----------Local Count, excluding submodules.
+        |        +-Local Area, excluding submodules.
+        |        | 
+      155        - wires
+      176        - wire bits
+        3        - public wires
+       24        - public wire bits
+        3        - ports
+       24        - port bits
+      164  3128.16 cells
+       14  245.862   gf180mcu_fd_sc_mcu7t5v0__and2_1
+        2   43.904   gf180mcu_fd_sc_mcu7t5v0__and3_1
+        9  158.054   gf180mcu_fd_sc_mcu7t5v0__aoi21_1
+        2   39.514   gf180mcu_fd_sc_mcu7t5v0__aoi22_1
+       14  122.931   gf180mcu_fd_sc_mcu7t5v0__clkinv_1
+       44  482.944   gf180mcu_fd_sc_mcu7t5v0__nand2_1
+        5   76.832   gf180mcu_fd_sc_mcu7t5v0__nand3_1
+        2   39.514   gf180mcu_fd_sc_mcu7t5v0__nand4_1
+        6   79.027   gf180mcu_fd_sc_mcu7t5v0__nor2_1
+       16  280.986   gf180mcu_fd_sc_mcu7t5v0__oai21_1
+       10  175.616   gf180mcu_fd_sc_mcu7t5v0__or2_1
+        5  142.688   gf180mcu_fd_sc_mcu7t5v0__xnor2_1
+        2   105.37   gf180mcu_fd_sc_mcu7t5v0__xnor3_1
+       22  579.533   gf180mcu_fd_sc_mcu7t5v0__xor2_1
+       11  555.386   gf180mcu_fd_sc_mcu7t5v0__xor3_1
+
+   Chip area for module '\mult_tap': 3128.160000
+     of which used for sequential elements: 0.000000 (0.00%)
+

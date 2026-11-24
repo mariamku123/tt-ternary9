@@ -1,0 +1,23 @@
+library(gf180mcu_fd_sc_mcu7t5v0__tt_025C_3v30) { 
+  library_features(report_delay_calculation, report_power_calculation);
+  time_unit : 1ns ; 
+  nom_process : 1 ; 
+  nom_temperature : 25 ; 
+  nom_voltage : 3.3 ; 
+gf180mcu_fd_sc_mcu7t5v0.lef
+ff_125C_1v98.lib
+ff_125C_3v60.lib
+ff_125C_5v50.lib
+ff_n40C_1v98.lib
+ff_n40C_3v60.lib
+ff_n40C_5v50.lib
+ss_125C_1v62.lib
+ss_125C_3v00.lib
+ss_125C_4v50.lib
+ss_n40C_1v62.lib
+ss_n40C_3v00.lib
+ss_n40C_4v50.lib
+tt_025C_1v80.lib
+tt_025C_3v30.lib
+tt_025C_5v00.lib
+cells in library: 229

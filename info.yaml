@@ -1,0 +1,40 @@
+project:
+  title:        "Ternary CNN 1-D Convolution Processor"
+  author:       "Mariam"
+  discord:      ""
+  description:  "Streaming 3-tap 1-D convolution with ternary weights (-1/0/+1): add/subtract/skip, zero-skipping, 8-bit saturated output"
+  language:     "Verilog"
+  clock_hz:     25000000
+  tiles: "1x1"
+  top_module:  "tt_um_ccen621"
+  source_files:
+    - "project.v"
+    - "ternary_conv.v"
+
+pinout:
+  ui[0]: "DATA0"
+  ui[1]: "DATA1"
+  ui[2]: "DATA2"
+  ui[3]: "DATA3"
+  ui[4]: "DATA4"
+  ui[5]: "DATA5"
+  ui[6]: "DATA6"
+  ui[7]: "DATA7"
+  uo[0]: "Y0"
+  uo[1]: "Y1"
+  uo[2]: "Y2"
+  uo[3]: "Y3"
+  uo[4]: "Y4"
+  uo[5]: "Y5"
+  uo[6]: "Y6"
+  uo[7]: "Y7"
+  uio[0]: "load_w"
+  uio[1]: "strobe"
+  uio[2]: "clear"
+  uio[3]: "hi_sel"
+  uio[4]: "out_valid"
+  uio[5]: "sat"
+  uio[6]: "all_skip"
+  uio[7]: "w_ready"
+
+yaml_version: 6

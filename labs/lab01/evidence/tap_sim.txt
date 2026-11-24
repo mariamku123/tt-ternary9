@@ -1,0 +1,2 @@
+PASS: ternary_tap, 20 cases (4 codes x 5 activations)
+labs/lab01/tb_ternary_tap.v:16: $finish called at 20 (1s)

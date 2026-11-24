@@ -17,7 +17,7 @@ module ternary_conv #(parameter TAPS = 3, parameter ACC_W = 12) (
   reg  [1:0]        w [0:TAPS-1];
   reg  signed [7:0] x [0:TAPS-1];                  // x[0] = previous sample
   integer wbyte;                                   // weight byte counter
-  integer i, k;
+  integer i, j, k;                                 // j: comb loop only
 
   // ---- datapath: add / subtract / skip per tap ----
   reg signed [ACC_W-1:0] sum;
@@ -25,10 +25,10 @@ module ternary_conv #(parameter TAPS = 3, parameter ACC_W = 12) (
   reg                    any_active;
   always @* begin
     sum = 0; any_active = 1'b0;
-    for (i = 0; i < TAPS; i = i + 1) begin
-      xi = (i == 0) ? din : x[i-1];                // tap 0 = incoming sample
-      if (xi != 0 && w[i] == W_POS)      begin sum = sum + {{(ACC_W-8){xi[7]}}, xi}; any_active = 1'b1; end
-      else if (xi != 0 && w[i] == W_NEG) begin sum = sum - {{(ACC_W-8){xi[7]}}, xi}; any_active = 1'b1; end
+    for (j = 0; j < TAPS; j = j + 1) begin
+      xi = (j == 0) ? din : x[j-1];                // tap 0 = incoming sample
+      if (xi != 0 && w[j] == W_POS)      begin sum = sum + {{(ACC_W-8){xi[7]}}, xi}; any_active = 1'b1; end
+      else if (xi != 0 && w[j] == W_NEG) begin sum = sum - {{(ACC_W-8){xi[7]}}, xi}; any_active = 1'b1; end
       // else: skip (no add/sub)
     end
   end

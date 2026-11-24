@@ -1,0 +1,8 @@
+date: 2026-11-24T14:10:05+04:00
+template: e0d770f
+tt-support-tools: 7d2d2ef
+PDK: gf180mcuD 54435919abffb937387ec956209f9cf5fd2dfbee
+docker: 29.9.3
+Icarus Verilog version 12.0 (stable) ()
+Yosys 0.33 (git sha1 2584903a060)
+tt pinned: 8f7b506
