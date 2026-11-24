@@ -1,0 +1,4 @@
+CLASS: BLOCK | SYMMETRY: X Y R90
+Power/ground pins: [('VDD', 'POWER', ['Metal2', 'Metal3']), ('VSS', 'GROUND', ['Metal1', 'Metal2', 'Metal3'])]
+Signal pins: 33 -> ['A', 'CEN', 'CLK', 'D', 'GWEN', 'Q', 'WEN']
+Pin layers: ['Metal1', 'Metal2', 'Metal3'] | OBS (blocked) layers: ['Metal1', 'Metal2', 'Metal3', 'Nwell']

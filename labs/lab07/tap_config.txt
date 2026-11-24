@@ -1,0 +1,11 @@
+FP_TAPCELL_DIST        None
+WELLTAP_CELL           gf180mcu_fd_sc_mcu7t5v0__filltie
+ENDCAP_CELL            gf180mcu_fd_sc_mcu7t5v0__endcap
+FP_WELLTAP_CELL        None
+FP_ENDCAP_CELL         None
+runs/wokwi/12-openroad-staprepnr
+runs/wokwi/19-openroad-tapendcapinsertion
+runs/wokwi/19-openroad-tapendcapinsertion
+runs/wokwi/55-openroad-stapostpnr
+     78 gf180mcu_fd_sc_mcu7t5v0__endcap
+    348 gf180mcu_fd_sc_mcu7t5v0__filltie

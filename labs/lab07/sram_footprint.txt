@@ -1,0 +1,9 @@
+TT 1x1 tile: die 346.64 x 160.72 um, core 51967 um2
+macro         bits     W um     H um   area um2  x core  fits?
+64x8           512    431.9    232.9     100572    1.94  NO
+128x8          1024    431.9    268.9     116119    2.23  NO
+256x8          2048    431.9    340.9     147212    2.83  NO
+512x8          4096    431.9    484.9     209400    4.03  NO
+
+Ternary design storage: weights 3x2 = 6 bits, window 2x8 = 16 bits, tap terms 3x9 = 27 bits, + control
+Flip-flop storage today: 65 dffrnq_1 = 4,850 um2 total (Lab 4)
