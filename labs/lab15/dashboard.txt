@@ -1,0 +1,18 @@
+P9 Ternary CNN conv  |  GF180 1x1  |  40 ns  |  commit 06cb29d
+----------------------------------------------------------
+RTL main (10 tests)                   10/10   PASS
+RTL bring-up + illegal                  2/2   PASS
+GL main (final netlist)               10/10   PASS
+GL bring-up                             2/2   PASS
+RTL parameter sweep                     9/9   PASS
+Setup WS (all corners)            +15.23 ns   PASS
+Hold WS (all corners)              +0.42 ns   PASS
+Route DRC                                 0   PASS
+Magic DRC                                 0   PASS
+LVS errors                                0   PASS
+Antenna nets                              0   PASS
+Max slew / cap (max_ss)               4 / 1   INFO
+Utilization (core)                   29.1 %   INFO
+Power (nom tt)                      1.32 mW   INFO
+----------------------------------------------------------
+INFO = explained in assessment (Lab 12 slew/cap, Lab 6 utilization)

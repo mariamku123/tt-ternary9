@@ -1,0 +1,6 @@
+# Synthesis warnings
+
+* Warning: Replacing memory \t with list of registers. See /home/mariam/ccen621/ternary9/src/ternary_conv.v:55
+* Warning: Replacing memory \x with list of registers. See /home/mariam/ccen621/ternary9/src/ternary_conv.v:55
+* Warning: Replacing memory \w with list of registers. See /home/mariam/ccen621/ternary9/src/ternary_conv.v:55
+* Warning: Replacing memory \tn with list of registers. See /home/mariam/ccen621/ternary9/src/ternary_conv.v:39

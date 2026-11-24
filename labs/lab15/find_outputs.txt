@@ -1,0 +1,14 @@
+runs/wokwi/final/klayout_gds/tt_um_ccen621.klayout.gds
+runs/wokwi/final/mag_gds/tt_um_ccen621.magic.gds
+runs/wokwi/final/spef/max/tt_um_ccen621.max.spef
+runs/wokwi/final/spef/nom/tt_um_ccen621.nom.spef
+runs/wokwi/final/spef/min/tt_um_ccen621.min.spef
+runs/wokwi/final/gds/tt_um_ccen621.gds
+runs/wokwi/final/lef/tt_um_ccen621.lef
+runs/wokwi/58-klayout-streamout/tt_um_ccen621.klayout.gds
+runs/wokwi/54-openroad-rcx/max/tt_um_ccen621.max.spef
+runs/wokwi/54-openroad-rcx/nom/tt_um_ccen621.nom.spef
+runs/wokwi/54-openroad-rcx/min/tt_um_ccen621.min.spef
+runs/wokwi/57-magic-streamout/tt_um_ccen621.magic.gds
+runs/wokwi/57-magic-streamout/tt_um_ccen621.gds
+runs/wokwi/60-magic-writelef/tt_um_ccen621.lef

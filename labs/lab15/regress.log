@@ -1,0 +1,12 @@
+[03:03:44] commit 06cb29d
+RTL main:                                                         ** TESTS=10 PASS=10 FAIL=0 SKIP=0              81034.01           0.33     244103.37  **
+RTL bringup:                                                         ** TESTS=2 PASS=2 FAIL=0 SKIP=0                    2560.00           0.01     203774.95  **
+RTL sweep:                                                         ** TESTS=1 PASS=1 FAIL=0 SKIP=0              34660.00           0.08     435045.99  **
+RTL sweep:                                                         **************************************************************************************
+[03:03:52] harden start
+                    KLayout.DRC may have been skipped.                          
+[03:05:47] warnings: 0
+GL main:                                                         ** TESTS=10 PASS=10 FAIL=0 SKIP=0              81034.01           0.83      98208.42  **
+GL bringup:                                                         ** TESTS=2 PASS=2 FAIL=0 SKIP=0                    2560.00           0.05      56619.41  **
+[03:05:51] done
+sweep configs passed: 9

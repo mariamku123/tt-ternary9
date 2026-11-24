@@ -1,0 +1,19 @@
+# P9 release manifest  commit 06cb29d  2026-11-25T03:06:27+04:00
+d6a100272e224e3d848f747e29def350934d489ec5348495d90d9c22b1d5b0cd  runs/wokwi/final/gds/tt_um_ccen621.gds
+9da4289d97adfe79434d8ab922990fa38b32de7c046b8ba540a5d0b08847f042  runs/wokwi/final/lef/tt_um_ccen621.lef
+73e8788654a0b2195f5a16e2354826980103ae34b1636e5b1d1e4ce1a575b44f  runs/wokwi/final/pnl/tt_um_ccen621.pnl.v
+90459d1f5ca18226108ab97e739859dfdd6f9038d372ba49322a384aaf0fb1da  runs/wokwi/final/nl/tt_um_ccen621.nl.v
+d5597cfc8ad714232c4c824d036c1ed53e5912682ee8da6923008c5891508ee1  runs/wokwi/final/def/tt_um_ccen621.def
+cd513aed69fe21a13ee4342078b566b749c571ca9956cf00a9739e565694b888  runs/wokwi/final/spef/max/tt_um_ccen621.max.spef
+479110e83e05fda3963d19ae126020b49df4495d822679d2a8d69b32b2d35c51  runs/wokwi/final/spef/min/tt_um_ccen621.min.spef
+62c179340079e235b668854ce6d2266bb3bb2b5a45adce8452a80042fc6402a9  runs/wokwi/final/spef/nom/tt_um_ccen621.nom.spef
+2bc644432e309240a2573c444615c0ab42edaa55e8b1687dc0a9ede26bd4ee6b  runs/wokwi/final/sdc/tt_um_ccen621.sdc
+2415a60ee3fe696aa79277b6246818190a14335315b844123d6e0bb0e8b05df1  runs/wokwi/final/metrics.json
+0b853b39b3055b6a7f5a5fbe6d42917e41af65772e4720d8a6dc7798cc7a962d  src/conv_int4_base.v
+b924a2c2db01222e4a75f97f1eb3dd517ca55a7ef767125059d55259ed777b71  src/project.v
+e84dbbb90e071a635fe0bc92d3f71a2e1c5732eec809801c35ee3096c007b91e  src/ternary_conv.v
+e2cd44eeddbb4685d14b4b79724c1582179532e39beff2455fdf886fa3decac8  src/config.json
+9afc43d7cb5859683e326f1750df405f4e14882ae006cb0b3fc174a7fc2822ca  info.yaml
+77b3f21f44226e20a058e15334db66cf2ab6e9434167d186c04da16bfdc3c4b8  docs/info.md
+size 1124228 runs/wokwi/final/gds/tt_um_ccen621.gds
+size 15098 runs/wokwi/final/lef/tt_um_ccen621.lef
