@@ -1,0 +1,7 @@
+timing__setup__ws 15.23330305014911
+timing__hold__ws 0.42474397423660787
+design__max_slew_violation__count 4
+design__max_cap_violation__count 1
+route__drc_errors 0
+magic__drc_error__count 0
+design__lvs_error__count 0

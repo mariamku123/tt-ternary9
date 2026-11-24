@@ -1,0 +1,15 @@
+metric                    before (dly ok)   after (no dly)
+setup WS (all)             3.343554860950   14.06257550210
+hold WS (all)              0.418812885115   0.418785240561
+setup WS max_ss            3.343554860950   14.06257550210
+hold WS max_ff             0.423471381058   0.423434521653
+max slew viol (all)                    68               55
+max slew viol max_ss                   68               55
+max cap viol                            0                1
+instances                            2221             2278
+timing repair buffers                  65               66
+wirelength um                       17817            17811
+route DRC                               0                0
+magic DRC                               0                0
+LVS                                     0                0
+power total W              0.001324809389   0.001323404605

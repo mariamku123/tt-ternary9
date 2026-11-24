@@ -1,0 +1,12 @@
+== runs/wokwi/final/spef/max/tt_um_ccen621.max.spef
+516
+== runs/wokwi/final/spef/min/tt_um_ccen621.min.spef
+516
+== runs/wokwi/final/spef/nom/tt_um_ccen621.nom.spef
+516
+[min] C_UNIT 1 PF  total C = 2.36  clk C = 0.0170
+   top-3 nets: net35=0.0428, net37=0.0363, net18=0.0331
+[nom] C_UNIT 1 PF  total C = 2.62  clk C = 0.0186
+   top-3 nets: net35=0.0475, net37=0.0408, net18=0.0370
+[max] C_UNIT 1 PF  total C = 2.95  clk C = 0.0205
+   top-3 nets: net35=0.0532, net37=0.0462, net18=0.0416

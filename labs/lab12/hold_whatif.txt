@@ -1,0 +1,14 @@
+metric                       ECO design   hold what-if
+setup WS max_ss            15.233303050   14.014706236
+hold WS max_ff             0.4308280520   1.0529695191
+hold WS tt                 0.9370007257   1.9775004415
+hold WS ss                 2.1576252506   4.1654503247
+hold buffers                       None           None
+timing repair buffers                46            269
+instances                          2252           2501
+stdcell area um2                15138.1        18075.3
+wirelength um                     17607          19634
+max slew viol                         4              4
+route DRC                             0              0
+LVS                                   0              0
+power W                    0.0013168427   0.0013735363
