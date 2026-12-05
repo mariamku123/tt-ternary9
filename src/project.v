@@ -1,6 +1,6 @@
 // TinyTapeout wrapper for the ternary convolution processor (see docs/spec.md)
 `default_nettype none
-module tt_um_ccen621 (
+module tt_um_mariamku123_ternary3 (
   input  wire [7:0] ui_in,    // DATA: weight byte or activation
   output wire [7:0] uo_out,   // Y: saturated 8-bit result (hi_sel=0) or y >>> 8 (hi_sel=1)
   input  wire [7:0] uio_in,   // [0]=load_w [1]=strobe [2]=clear [3]=hi_sel
